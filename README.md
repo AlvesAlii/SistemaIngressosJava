@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/capa-escuro.svg"><img src="docs/capa-claro.svg" alt="Sistema de Ingressos: eventos e valores normal, meia e VIP" width="640"></picture>
+<img src="docs/capa.svg" alt="Sistema de Ingressos: eventos e valores normal, meia e VIP" width="640">
 
 # Sistema de Ingressos
 
